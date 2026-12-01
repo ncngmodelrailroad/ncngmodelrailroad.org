@@ -10,19 +10,14 @@ By the end of this guide you can build a small hillside with dirt, grass, and bu
 
 ## Your first scenery patch
 
-Start on a scrap board about a foot square. Build in layers: shape, paint, dirt, then bushes. Each layer hides mistakes in the one below.
+This small sample needs no special tools. Use scrap cardboard, water-based brown paint, a brush, white glue, and a pinch of colored foam crumbs (ground foam). If you do not have these, try the project during a club visit before buying anything.
 
-1. **Shape a hill.** Crumple newspaper into a low mound and tape it down. Dip strips of plaster cloth (gauze coated with dry plaster) in water and lay them over the mound, overlapping each strip. Let it dry fully.
-2. **Paint it.** Brush on flat (not shiny) earth-colored paint.
-3. **Sprinkle while wet.** While the paint is still wet, sprinkle your finest dirt or foam over it. Let it dry, then tip the board and tap off the loose bits.
-4. **Add texture.** Sprinkle a coarser layer in patches. Leave some bare dirt showing.
-5. **Glue it down.** Mist it with wet water, then drip on scenery glue until it soaks through.
-6. **Add bushes.** Press a few clumps of coarse foam into the wet glue near the bottom of the hill.
-7. **Leave it overnight.** In the morning, compare it to a photo of a real hillside and redo anything that looks off.
+1. Brush the paint onto the cardboard.
+2. While the paint is wet, sprinkle a little ground foam on one corner. Leave some paint showing.
+3. Mix a spoonful of white glue with a little water. Drip it over the foam to hold it in place.
+4. Let it dry. Compare the bare and grassy areas, then try another color or add more foam.
 
-Keep the board. It becomes your test patch for new colors and products.
-
-Rules for this project: wear safety glasses when you sprinkle or spray, and keep scenery tools and containers out of the kitchen.
+Work over a tray or scrap paper, keep the materials away from food, and wash your hands when you finish. Keep the sample to test colors and materials later.
 
 ## The glue trick: bonded scenery
 
